@@ -14,7 +14,7 @@ werden übersprungen. Nach einem Abbruch das Skript also einfach erneut starten.
 """
 
 import argparse
-import fnmatch
+import fnmatchw
 import hashlib
 import os
 import shlex

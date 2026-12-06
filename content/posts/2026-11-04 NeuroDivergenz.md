@@ -107,6 +107,10 @@ Ein 10-minütiges [Intro zu ADHS](https://www.youtube.com/watch?v=Thgs1h83f1Q)
 - [Marathon des Sables](https://www.youtube.com/watch?v=FlzJgHFE05U&list=PLE54sfTKQFdY&index=11)
 - [Eventwell Manifesto](https://eventwell.org/the-eventwell-manifesto/)
 - [NMI Self-Assessment Workbook](https://eventwell.org/wp-content/uploads/2026/06/NMI-Self-Assessment-Workbook-2026-3.pdf)
+- Aktuelle Berichterstattung ist oft Problematisch https://assets.steadyhq.com/production/post/ea0087b8-817c-4f5b-89dc-8cfed485f817/uploads/images/zlzuj3axmw/Zwischen_Wunschdiagnose_und_Superkraft.png
+- Joyned Duo-Test https://www.joyn.de/play/filme/adhs-hype-oder-krankheit wurde von Betroffenen meist als mangelhaft empfunden, obwohl die Ärztin im Vorstand von "ADHS-Deutschland" ist.
+- Jenke Report https://www.joyn.de/play/serien/jenke-report/9-1-jenkereport-adhs-modediagnose-krankheit-oder-superkraft
+- 
 
 ## ADHS am Arbeitsplatz
 
